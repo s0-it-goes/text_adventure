@@ -1,0 +1,1 @@
+int readfile(char *file, char ***location_storage, int storage_size);
